@@ -1,0 +1,308 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AAA0000101 /* AppMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0000201 /* AppMain.swift */; };
+		AAA0000102 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0000202 /* ContentView.swift */; };
+		AAA0000103 /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0000203 /* Movie.swift */; };
+		AAA0000104 /* MovieListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0000204 /* MovieListViewModel.swift */; };
+		AAA0000105 /* MovieListView_MVVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0000205 /* MovieListView_MVVM.swift */; };
+		AAA0000106 /* MovieListPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0000206 /* MovieListPresenter.swift */; };
+		AAA0000107 /* MovieListView_Presenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0000207 /* MovieListView_Presenter.swift */; };
+		AAA0000108 /* MovieListRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0000208 /* MovieListRouter.swift */; };
+		AAA0000109 /* MovieListView_VIPER.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0000209 /* MovieListView_VIPER.swift */; };
+		AAA0000110 /* MovieTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0000211 /* MovieTableViewCell.swift */; };
+		AAA0000111 /* MovieDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0000212 /* MovieDetailViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AAA0000201 /* AppMain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMain.swift; sourceTree = "<group>"; };
+		AAA0000202 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AAA0000203 /* Movie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Movie.swift; sourceTree = "<group>"; };
+		AAA0000204 /* MovieListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieListViewModel.swift; sourceTree = "<group>"; };
+		AAA0000205 /* MovieListView_MVVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieListView_MVVM.swift; sourceTree = "<group>"; };
+		AAA0000206 /* MovieListPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieListPresenter.swift; sourceTree = "<group>"; };
+		AAA0000207 /* MovieListView_Presenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieListView_Presenter.swift; sourceTree = "<group>"; };
+		AAA0000208 /* MovieListRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieListRouter.swift; sourceTree = "<group>"; };
+		AAA0000209 /* MovieListView_VIPER.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieListView_VIPER.swift; sourceTree = "<group>"; };
+		AAA0000210 /* ArchitectureDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ArchitectureDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAA0000211 /* MovieTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieTableViewCell.swift; sourceTree = "<group>"; };
+		AAA0000212 /* MovieDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AAA0000301 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AAA0000401 = {
+			isa = PBXGroup;
+			children = (
+				AAA0000402 /* ArchitectureDemo */,
+				AAA0000410 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AAA0000402 /* ArchitectureDemo */ = {
+			isa = PBXGroup;
+			children = (
+				AAA0000201 /* AppMain.swift */,
+				AAA0000202 /* ContentView.swift */,
+				AAA0000403 /* Entities */,
+				AAA0000404 /* Stage1_MVVM */,
+				AAA0000405 /* Stage2_Presenter */,
+				AAA0000406 /* Stage3_VIPER */,
+			);
+			name = ArchitectureDemo;
+			sourceTree = SOURCE_ROOT;
+		};
+		AAA0000403 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				AAA0000203 /* Movie.swift */,
+				AAA0000211 /* MovieTableViewCell.swift */,
+				AAA0000212 /* MovieDetailViewController.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		AAA0000404 /* Stage1_MVVM */ = {
+			isa = PBXGroup;
+			children = (
+				AAA0000204 /* MovieListViewModel.swift */,
+				AAA0000205 /* MovieListView_MVVM.swift */,
+			);
+			path = Stage1_MVVM;
+			sourceTree = "<group>";
+		};
+		AAA0000405 /* Stage2_Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				AAA0000206 /* MovieListPresenter.swift */,
+				AAA0000207 /* MovieListView_Presenter.swift */,
+			);
+			path = Stage2_Presenter;
+			sourceTree = "<group>";
+		};
+		AAA0000406 /* Stage3_VIPER */ = {
+			isa = PBXGroup;
+			children = (
+				AAA0000208 /* MovieListRouter.swift */,
+				AAA0000209 /* MovieListView_VIPER.swift */,
+			);
+			path = Stage3_VIPER;
+			sourceTree = "<group>";
+		};
+		AAA0000410 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AAA0000210 /* ArchitectureDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AAA0000501 /* ArchitectureDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAA0000701 /* Build configuration list for PBXNativeTarget "ArchitectureDemo" */;
+			buildPhases = (
+				AAA0000601 /* Sources */,
+				AAA0000301 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ArchitectureDemo;
+			productName = ArchitectureDemo;
+			productReference = AAA0000210 /* ArchitectureDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AAA0000801 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = AAA0000702 /* Build configuration list for PBXProject "ArchitectureDemo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = AAA0000401;
+			productRefGroup = AAA0000410 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AAA0000501 /* ArchitectureDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AAA0000601 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAA0000101 /* AppMain.swift in Sources */,
+				AAA0000102 /* ContentView.swift in Sources */,
+				AAA0000103 /* Movie.swift in Sources */,
+				AAA0000104 /* MovieListViewModel.swift in Sources */,
+				AAA0000105 /* MovieListView_MVVM.swift in Sources */,
+				AAA0000106 /* MovieListPresenter.swift in Sources */,
+				AAA0000107 /* MovieListView_Presenter.swift in Sources */,
+				AAA0000108 /* MovieListRouter.swift in Sources */,
+				AAA0000109 /* MovieListView_VIPER.swift in Sources */,
+				AAA0000110 /* MovieTableViewCell.swift in Sources */,
+				AAA0000111 /* MovieDetailViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AAA0000901 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 248G564833;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iosdemo.ArchitectureDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AAA0000902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 248G564833;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iosdemo.ArchitectureDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AAA0000903 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AAA0000904 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AAA0000701 /* Build configuration list for PBXNativeTarget "ArchitectureDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAA0000901 /* Debug */,
+				AAA0000902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAA0000702 /* Build configuration list for PBXProject "ArchitectureDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAA0000903 /* Debug */,
+				AAA0000904 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AAA0000801 /* Project object */;
+}
